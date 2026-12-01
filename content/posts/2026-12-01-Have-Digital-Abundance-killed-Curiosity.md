@@ -1,7 +1,7 @@
 ---
 title: Have Digital Abundance killed Curiosity?
 date: 2026-12-01
-tags:
+tags: university, teaching, STEM
 thumbnail: /static/images/2026-12-01-Have-Digital-Abundance-killed-Curiosity-thumb.jpg
 ---
 <!-- Thumbnail credit: "A college professor teaching in a university classroom full of students in Tennessee, United States 03.jpg" via https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_03.jpg (CC BY 4.0, by Harrison Keely) -->
